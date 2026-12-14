@@ -4,62 +4,6 @@
   "isBank": true,
   "candles": [
     [
-      "2025-11-17",
-      14104.9,
-      14478.26,
-      14021.93,
-      14478.26,
-      3403376
-    ],
-    [
-      "2025-11-18",
-      14478.26,
-      14478.26,
-      14146.38,
-      14395.3,
-      3416139
-    ],
-    [
-      "2025-11-19",
-      14395.3,
-      14395.3,
-      14104.9,
-      14270.84,
-      3172569
-    ],
-    [
-      "2025-11-20",
-      14229.36,
-      14270.84,
-      14104.9,
-      14104.9,
-      3062186
-    ],
-    [
-      "2025-11-21",
-      13938.96,
-      14229.36,
-      13938.96,
-      14229.36,
-      2858557
-    ],
-    [
-      "2025-11-24",
-      14187.87,
-      14436.78,
-      14063.42,
-      14436.78,
-      2412240
-    ],
-    [
-      "2025-11-25",
-      14270.84,
-      14353.81,
-      14021.93,
-      14187.87,
-      2523997
-    ],
-    [
       "2025-11-26",
       14146.38,
       14312.32,
@@ -2082,14 +2026,70 @@
       15000,
       15000,
       3436400
+    ],
+    [
+      "2026-12-04",
+      15050,
+      15550,
+      15050,
+      15450,
+      2062600
+    ],
+    [
+      "2026-12-07",
+      15450,
+      15500,
+      14950,
+      15000,
+      2148100
+    ],
+    [
+      "2026-12-08",
+      15000,
+      15200,
+      14350,
+      14500,
+      3116000
+    ],
+    [
+      "2026-12-09",
+      14500,
+      14900,
+      14000,
+      14900,
+      2367800
+    ],
+    [
+      "2026-12-10",
+      14750,
+      14900,
+      14550,
+      14850,
+      2138500
+    ],
+    [
+      "2026-12-11",
+      14600,
+      14800,
+      14350,
+      14800,
+      2333600
+    ],
+    [
+      "2026-12-14",
+      14850,
+      14850,
+      14650,
+      14800,
+      2223500
     ]
   ],
   "indicators": {
-    "date": "2026-12-03",
-    "close": 15000,
+    "date": "2026-12-14",
+    "close": 14800,
     "sma50": null,
     "sma200": null,
-    "ema12": null,
+    "ema12": 15065.50788954635,
     "ema26": null,
     "ema50": null,
     "ema200": null,
@@ -2100,11 +2100,11 @@
     "bollingerUpper": null,
     "bollingerMiddle": null,
     "bollingerLower": null,
-    "atr14": null
+    "atr14": 564.2857142857143
   },
   "relativeStrength": {
-    "20": 0.038154,
-    "60": -0.055461
+    "20": 0.025413,
+    "60": -0.301273
   },
   "notes": [
     {
@@ -2112,17 +2112,17 @@
       "horizonSessions": 20,
       "direction": "sideways",
       "thesis": "Daily candles only. The close of 14800 on 2026-11-06 sits at range position 0.05 of the 20-session range and 0.01 of the 60-session range, after the September spike (high 24800 on 2026-09-18) fully retraced; the close is back at the August base around 14750 to 15050 and near the June low of 14650. Price is below SMA50 17578 and EMA50 16556 and slightly below SMA200 15340 and EMA200 15901; EMA12 is under EMA26 and the MACD histogram is slightly negative. Wilder RSI14 is 34.0 (Cutler RSI14 34.7, neutral zone, not oversold). The close is just above the lower Bollinger band 14687 and below the 100-bar volume-profile value area low 14861. Over 20 sessions the stock fell 11.9% while VNINDEX fell 0.6%, and it lagged the bank peers; over 60 sessions it was close to VNINDEX. The last session fell 2.3% on volume 0.89x its 20-session average, so the decline is not accompanied by heavy volume. The trend is down but price is at a multi-month base with momentum stretched, so the 20-session view is sideways (between -4% and +5%). A daily close under 14200 would point to a break of the base; a close above 15550 would point to a rebound. For reference only; this kind of view has never been tested on this stock.",
-      "status": "pending",
-      "pendingReason": "immature",
+      "status": "scored",
+      "pendingReason": null,
       "targetDate": "2026-12-04",
-      "returnPct": null,
-      "hit": null
+      "returnPct": 0.043918918918918914,
+      "hit": true
     }
   ],
   "score": {
-    "scored": 0,
-    "hits": 0,
-    "baselineHits": 0,
-    "sampleStatus": "no-data"
+    "scored": 1,
+    "hits": 1,
+    "baselineHits": 1,
+    "sampleStatus": "insufficient-sample"
   }
 }

@@ -4,62 +4,6 @@
   "isBank": true,
   "candles": [
     [
-      "2025-11-17",
-      48100,
-      49050,
-      47900,
-      48900,
-      10169700
-    ],
-    [
-      "2025-11-18",
-      48900,
-      49650,
-      48500,
-      49500,
-      8541600
-    ],
-    [
-      "2025-11-19",
-      49450,
-      50300,
-      49050,
-      49500,
-      9515600
-    ],
-    [
-      "2025-11-20",
-      49500,
-      49800,
-      49100,
-      49500,
-      5896100
-    ],
-    [
-      "2025-11-21",
-      49050,
-      51300,
-      48900,
-      51300,
-      10132900
-    ],
-    [
-      "2025-11-24",
-      51500,
-      51500,
-      50000,
-      50000,
-      6116900
-    ],
-    [
-      "2025-11-25",
-      50000,
-      51000,
-      49750,
-      50000,
-      5219100
-    ],
-    [
       "2025-11-26",
       50100,
       51200,
@@ -2082,14 +2026,70 @@
       69000,
       69500,
       2325500
+    ],
+    [
+      "2026-12-04",
+      70300,
+      72100,
+      69900,
+      70800,
+      2993800
+    ],
+    [
+      "2026-12-07",
+      70800,
+      73500,
+      69800,
+      71900,
+      6556100
+    ],
+    [
+      "2026-12-08",
+      72300,
+      72500,
+      70300,
+      70500,
+      1677500
+    ],
+    [
+      "2026-12-09",
+      70100,
+      72100,
+      70100,
+      71500,
+      1058800
+    ],
+    [
+      "2026-12-10",
+      71200,
+      71400,
+      70600,
+      70700,
+      770100
+    ],
+    [
+      "2026-12-11",
+      70100,
+      70700,
+      69600,
+      69800,
+      1419700
+    ],
+    [
+      "2026-12-14",
+      70100,
+      70900,
+      69900,
+      70000,
+      1300800
     ]
   ],
   "indicators": {
-    "date": "2026-12-03",
-    "close": 69500,
+    "date": "2026-12-14",
+    "close": 70000,
     "sma50": null,
     "sma200": null,
-    "ema12": null,
+    "ema12": 70164.89151873767,
     "ema26": null,
     "ema50": null,
     "ema200": null,
@@ -2100,11 +2100,11 @@
     "bollingerUpper": null,
     "bollingerMiddle": null,
     "bollingerLower": null,
-    "atr14": null
+    "atr14": 2050
   },
   "relativeStrength": {
-    "20": 0.074643,
-    "60": 0.00321
+    "20": 0.025171,
+    "60": -0.02024
   },
   "notes": [
     {
@@ -2112,17 +2112,17 @@
       "horizonSessions": 20,
       "direction": "sideways",
       "thesis": "Technical-only view on daily candles, for reference only. The close of 2026-11-06 at 70000 ended a five-session rebound of 5.6% from the 65100 low of 2026-11-02, with volume 1.25x its 20-session average on the last bar. The close sits just under SMA50 70930 and above SMA200 68762 and EMA200 67202, while EMA12 remains below EMA26 and the MACD histogram is positive. Wilder RSI14 reads 57.6, but the simple-average RSI14 of the conditions reads 75.3 and moved into overbought on the last bar; the two readings disagree. In the 20-session window the close is near the top of the range (range position 0.95), while over 60 sessions it is mid-range (0.50), below the 79000 high of 2026-09-10 and under the volume-profile point of control near 71900. Over 20 sessions the close rose 4.0% against a 0.6% decline in the index, while the 60-session return of -5.8% trails the index by 3.1 points. The short-term rebound is not yet confirmed by a close above SMA50, and the larger leg since September is still down. The view is sideways over 20 sessions: a rise of 5% or more would need a clear break above 70930 and the 71900 area, while a 4% decline would bring price back to the 67200 area of late October.",
-      "status": "pending",
-      "pendingReason": "immature",
+      "status": "scored",
+      "pendingReason": null,
       "targetDate": "2026-12-04",
-      "returnPct": null,
-      "hit": null
+      "returnPct": 0.011428571428571429,
+      "hit": true
     }
   ],
   "score": {
-    "scored": 0,
-    "hits": 0,
-    "baselineHits": 0,
-    "sampleStatus": "no-data"
+    "scored": 1,
+    "hits": 1,
+    "baselineHits": 1,
+    "sampleStatus": "insufficient-sample"
   }
 }

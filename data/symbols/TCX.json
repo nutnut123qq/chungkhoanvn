@@ -4,62 +4,6 @@
   "isBank": false,
   "candles": [
     [
-      "2025-11-17",
-      30104.01,
-      31272.43,
-      29966.55,
-      30997.51,
-      2566912
-    ],
-    [
-      "2025-11-18",
-      30928.78,
-      31238.06,
-      30585.12,
-      31203.7,
-      2376203
-    ],
-    [
-      "2025-11-19",
-      31134.97,
-      31169.33,
-      30585.12,
-      30928.78,
-      1866007
-    ],
-    [
-      "2025-11-20",
-      30791.31,
-      31066.24,
-      30275.83,
-      30928.78,
-      811143
-    ],
-    [
-      "2025-11-21",
-      30825.68,
-      30894.41,
-      30310.2,
-      30894.41,
-      1025448
-    ],
-    [
-      "2025-11-24",
-      30928.78,
-      32097.2,
-      30688.22,
-      31409.89,
-      3381384
-    ],
-    [
-      "2025-11-25",
-      31409.89,
-      31512.99,
-      30928.78,
-      31341.16,
-      1172577
-    ],
-    [
       "2025-11-26",
       31341.16,
       31959.73,
@@ -2082,14 +2026,70 @@
       26900,
       27250,
       1875600
+    ],
+    [
+      "2026-12-04",
+      27200,
+      27500,
+      26750,
+      27300,
+      1304700
+    ],
+    [
+      "2026-12-07",
+      27100,
+      27300,
+      26900,
+      26900,
+      880800
+    ],
+    [
+      "2026-12-08",
+      26900,
+      27100,
+      26600,
+      26600,
+      1613700
+    ],
+    [
+      "2026-12-09",
+      26450,
+      27800,
+      26350,
+      27700,
+      2355500
+    ],
+    [
+      "2026-12-10",
+      27700,
+      27750,
+      27400,
+      27400,
+      909200
+    ],
+    [
+      "2026-12-11",
+      26900,
+      27250,
+      26750,
+      27100,
+      1247000
+    ],
+    [
+      "2026-12-14",
+      27250,
+      27400,
+      27100,
+      27100,
+      1109800
     ]
   ],
   "indicators": {
-    "date": "2026-12-03",
-    "close": 27250,
+    "date": "2026-12-14",
+    "close": 27100,
     "sma50": null,
     "sma200": null,
-    "ema12": null,
+    "ema12": 27105.966469428007,
     "ema26": null,
     "ema50": null,
     "ema200": null,
@@ -2100,11 +2100,11 @@
     "bollingerUpper": null,
     "bollingerMiddle": null,
     "bollingerLower": null,
-    "atr14": null
+    "atr14": 628.5714285714286
   },
   "relativeStrength": {
-    "20": 0.009254,
-    "60": -0.085386
+    "20": -0.002067,
+    "60": -0.055063
   },
   "notes": [
     {
@@ -2112,17 +2112,17 @@
       "horizonSessions": 20,
       "direction": "sideways",
       "thesis": "Daily candles only. The close of 2026-11-06 was 29000, up 7.2% over 20 sessions but down 14.7% over 60 sessions. Price sits below SMA50 29776 and far below SMA200 34287, and the 12-period EMA remains below the 26-period EMA, so the longer trend is still down. The short-term picture improved: the 2026-11-02 to 2026-11-06 sessions formed a morning star and then a bullish engulfing pattern on volume near 2x its 20-session average, the MACD histogram is positive while MACD is still below zero, and Wilder RSI14 is 53.5 (neutral). The close is at range position 0.75 of the 20-session range (26100 to 29950) but only 0.31 of the 60-session range. An up outcome over 20 sessions needs a close of about 30450 or higher, which means clearing the 20-session high 29950, the upper Bollinger band near 29915 and SMA50 together; a down outcome needs about 27840 or lower. With the rebound not yet confirmed above SMA50 and the longer trend still down, the view is sideways over 20 sessions. Relative strength is positive against the index over 20 sessions (+7.8 points) and negative over 60 sessions (-12.0 points). For reference only; this kind of call has never been tested on this stock.",
-      "status": "pending",
-      "pendingReason": "immature",
+      "status": "scored",
+      "pendingReason": null,
       "targetDate": "2026-12-04",
-      "returnPct": null,
-      "hit": null
+      "returnPct": -0.05862068965517241,
+      "hit": false
     }
   ],
   "score": {
-    "scored": 0,
+    "scored": 1,
     "hits": 0,
     "baselineHits": 0,
-    "sampleStatus": "no-data"
+    "sampleStatus": "insufficient-sample"
   }
 }

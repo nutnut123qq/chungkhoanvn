@@ -4,62 +4,6 @@
   "isBank": false,
   "candles": [
     [
-      "2025-11-17",
-      78902.2,
-      80068.24,
-      78902.2,
-      80068.24,
-      4519774
-    ],
-    [
-      "2025-11-18",
-      80165.41,
-      80845.6,
-      79582.39,
-      80651.26,
-      4422687
-    ],
-    [
-      "2025-11-19",
-      80651.26,
-      80845.6,
-      79290.88,
-      80068.24,
-      6069611
-    ],
-    [
-      "2025-11-20",
-      79971.07,
-      79971.07,
-      78513.52,
-      78707.86,
-      5083959
-    ],
-    [
-      "2025-11-21",
-      78124.84,
-      78124.84,
-      75889.92,
-      77736.16,
-      8338133
-    ],
-    [
-      "2025-11-24",
-      78027.67,
-      78124.84,
-      76958.8,
-      77055.97,
-      4153218
-    ],
-    [
-      "2025-11-25",
-      76764.45,
-      77541.82,
-      76278.6,
-      76278.6,
-      4227051
-    ],
-    [
       "2025-11-26",
       76278.6,
       77930.5,
@@ -2082,14 +2026,70 @@
       67500,
       67500,
       2084100
+    ],
+    [
+      "2026-12-04",
+      67600,
+      69200,
+      67000,
+      69100,
+      5217800
+    ],
+    [
+      "2026-12-07",
+      69000,
+      69400,
+      68500,
+      68700,
+      1947800
+    ],
+    [
+      "2026-12-08",
+      68800,
+      70000,
+      68300,
+      69100,
+      3202100
+    ],
+    [
+      "2026-12-09",
+      69100,
+      71100,
+      68100,
+      70800,
+      3228300
+    ],
+    [
+      "2026-12-10",
+      70900,
+      71000,
+      70000,
+      70700,
+      1348000
+    ],
+    [
+      "2026-12-11",
+      70100,
+      70600,
+      69300,
+      69300,
+      1448300
+    ],
+    [
+      "2026-12-14",
+      69900,
+      70400,
+      69300,
+      70100,
+      1615800
     ]
   ],
   "indicators": {
-    "date": "2026-12-03",
-    "close": 67500,
+    "date": "2026-12-14",
+    "close": 70100,
     "sma50": null,
     "sma200": null,
-    "ema12": null,
+    "ema12": 69285.84812623274,
     "ema26": null,
     "ema50": null,
     "ema200": null,
@@ -2100,11 +2100,11 @@
     "bollingerUpper": null,
     "bollingerMiddle": null,
     "bollingerLower": null,
-    "atr14": null
+    "atr14": 1614.2857142857142
   },
   "relativeStrength": {
-    "20": -0.045905,
-    "60": 0.05243
+    "20": 0.002299,
+    "60": 0.06445
   },
   "notes": [
     {
@@ -2112,17 +2112,17 @@
       "horizonSessions": 20,
       "direction": "sideways",
       "thesis": "Technical-only view for the next 20 sessions, for reference only: sideways. The daily regime is labelled sideways with normal volatility. The latest session closed at 73700, down 1.7% on the day, as a doji near the low of its range, with volume 1.06x its 20-session average. Price is above the SMA50 at 73217 but below the EMA200 at 74716 and the SMA200 at 77099, so the longer trend is not yet confirmed either way. Wilder RSI14 is 48.4, in the neutral zone. The fast EMA is slightly above the slow EMA, while the MACD line is below its signal line with a negative histogram. Bollinger band width is about 6% of the middle band, a narrow range. Over 20 sessions the stock fell 2.9% and lagged the VN-Index by 2.3 points; over 60 sessions it rose 2.0% and led the index by 4.7 points. The close sits at range position 0.41 inside the 20-session range of 71300 to 77200, above the volume-profile point of control at 71827 and below the value-area high at 76418. Daily ATR is about 2.1% of price. A move of plus 5% (about 77400) or minus 4% (about 70750) within 20 sessions would need a break of that range; for now the evidence is mixed. This kind of view has never been tested on this stock.",
-      "status": "pending",
-      "pendingReason": "immature",
+      "status": "scored",
+      "pendingReason": null,
       "targetDate": "2026-12-04",
-      "returnPct": null,
-      "hit": null
+      "returnPct": -0.06241519674355495,
+      "hit": false
     }
   ],
   "score": {
-    "scored": 0,
+    "scored": 1,
     "hits": 0,
     "baselineHits": 0,
-    "sampleStatus": "no-data"
+    "sampleStatus": "insufficient-sample"
   }
 }

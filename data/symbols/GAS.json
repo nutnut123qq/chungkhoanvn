@@ -4,62 +4,6 @@
   "isBank": false,
   "candles": [
     [
-      "2025-11-17",
-      61417.76,
-      62000.84,
-      60251.6,
-      61223.4,
-      691596
-    ],
-    [
-      "2025-11-18",
-      61612.12,
-      61612.12,
-      60348.78,
-      60640.32,
-      751333
-    ],
-    [
-      "2025-11-19",
-      60737.5,
-      61029.04,
-      60251.6,
-      60445.96,
-      381879
-    ],
-    [
-      "2025-11-20",
-      60445.96,
-      60543.14,
-      59960.06,
-      60348.78,
-      393427
-    ],
-    [
-      "2025-11-21",
-      59862.88,
-      60154.42,
-      59279.8,
-      60154.42,
-      468772
-    ],
-    [
-      "2025-11-24",
-      60154.42,
-      60251.6,
-      59279.8,
-      59279.8,
-      391379
-    ],
-    [
-      "2025-11-25",
-      59279.8,
-      59668.52,
-      59085.44,
-      59085.44,
-      407419
-    ],
-    [
       "2025-11-26",
       59085.44,
       60251.6,
@@ -2082,14 +2026,70 @@
       70900,
       70900,
       682700
+    ],
+    [
+      "2026-12-04",
+      70900,
+      72500,
+      70300,
+      72000,
+      580100
+    ],
+    [
+      "2026-12-07",
+      71700,
+      72600,
+      71400,
+      71500,
+      370700
+    ],
+    [
+      "2026-12-08",
+      71100,
+      73400,
+      71100,
+      72900,
+      786400
+    ],
+    [
+      "2026-12-09",
+      73000,
+      73000,
+      71100,
+      71100,
+      657700
+    ],
+    [
+      "2026-12-10",
+      71700,
+      72100,
+      70700,
+      71400,
+      327600
+    ],
+    [
+      "2026-12-11",
+      71200,
+      71400,
+      69200,
+      69300,
+      816200
+    ],
+    [
+      "2026-12-14",
+      69300,
+      70200,
+      69300,
+      70200,
+      533900
     ]
   ],
   "indicators": {
-    "date": "2026-12-03",
-    "close": 70900,
+    "date": "2026-12-14",
+    "close": 70200,
     "sma50": null,
     "sma200": null,
-    "ema12": null,
+    "ema12": 70864.44773175543,
     "ema26": null,
     "ema50": null,
     "ema200": null,
@@ -2100,11 +2100,11 @@
     "bollingerUpper": null,
     "bollingerMiddle": null,
     "bollingerLower": null,
-    "atr14": null
+    "atr14": 1900
   },
   "relativeStrength": {
-    "20": -0.014114,
-    "60": -0.051607
+    "20": 0.007637,
+    "60": -0.094505
   },
   "notes": [
     {
@@ -2112,17 +2112,17 @@
       "horizonSessions": 20,
       "direction": "sideways",
       "thesis": "GAS daily, signal session 2026-11-06, close 74100. The trend structure is weak: the close is below SMA50 80412 and SMA200 83037, EMA12 76395 is below EMA26 77725, and the MACD histogram is negative (-278, about -0.11 of ATR14). The regime label is bear trend with normal volatility. Wilder RSI14 is 37.8, low but not in the oversold zone; the simple-average RSI14 of the conditions module is 41.4. Price fell 8.2% over 20 sessions and 5.0% over five sessions, and the close sits near the bottom of its 20-session range (range position 0.04, low 73800 on 2026-10-29). The latest candle opened 74500, reached 76200 and closed at its low, a long upper wick (0.81 of the range): the stored recognizer calls it an inverted hammer, the conditions module a shooting-star shape. Volume was 0.68x its 20-session average, so the decline is not on heavy turnover. Over 20 sessions the stock lagged the index by 7.6 points; over 60 sessions it was 1.1 points ahead. The close is below the volume-profile point of control 75902 and above the value-area low 67795. Taken together: downside pressure without a confirmed break of the October low, and no sign of a reversal yet. The view for the next 20 sessions is sideways, meaning a close between -4% and +5% from 74100; a daily close below 73800 would tilt it lower, a close back above 77700 would tilt it higher. Technical-only, for reference only; this kind of call has never been tested on GAS.",
-      "status": "pending",
-      "pendingReason": "immature",
+      "status": "scored",
+      "pendingReason": null,
       "targetDate": "2026-12-04",
-      "returnPct": null,
-      "hit": null
+      "returnPct": -0.02834008097165992,
+      "hit": true
     }
   ],
   "score": {
-    "scored": 0,
-    "hits": 0,
-    "baselineHits": 0,
-    "sampleStatus": "no-data"
+    "scored": 1,
+    "hits": 1,
+    "baselineHits": 1,
+    "sampleStatus": "insufficient-sample"
   }
 }

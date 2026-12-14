@@ -4,62 +4,6 @@
   "isBank": true,
   "candles": [
     [
-      "2025-11-17",
-      18901.94,
-      19182.26,
-      18901.94,
-      19062.12,
-      16870916
-    ],
-    [
-      "2025-11-18",
-      19062.12,
-      19182.26,
-      18982.03,
-      18982.03,
-      19518817
-    ],
-    [
-      "2025-11-19",
-      19022.08,
-      19062.12,
-      18741.75,
-      18821.84,
-      16619445
-    ],
-    [
-      "2025-11-20",
-      18982.03,
-      18982.03,
-      18661.66,
-      18701.7,
-      13650003
-    ],
-    [
-      "2025-11-21",
-      18621.61,
-      18621.61,
-      18421.38,
-      18581.56,
-      26708027
-    ],
-    [
-      "2025-11-24",
-      18621.61,
-      18741.75,
-      18461.42,
-      18541.52,
-      10564501
-    ],
-    [
-      "2025-11-25",
-      18581.56,
-      18661.66,
-      18261.19,
-      18301.24,
-      18555373
-    ],
-    [
       "2025-11-26",
       18341.29,
       18781.8,
@@ -2082,14 +2026,70 @@
       18200,
       18350,
       6749300
+    ],
+    [
+      "2026-12-04",
+      18350,
+      18650,
+      18300,
+      18500,
+      8632000
+    ],
+    [
+      "2026-12-07",
+      18300,
+      18600,
+      18250,
+      18450,
+      7541500
+    ],
+    [
+      "2026-12-08",
+      18450,
+      18500,
+      18250,
+      18450,
+      7809900
+    ],
+    [
+      "2026-12-09",
+      18350,
+      18600,
+      18100,
+      18500,
+      9382700
+    ],
+    [
+      "2026-12-10",
+      18400,
+      18500,
+      18350,
+      18350,
+      3486100
+    ],
+    [
+      "2026-12-11",
+      18300,
+      18300,
+      18150,
+      18150,
+      6050800
+    ],
+    [
+      "2026-12-14",
+      18250,
+      18400,
+      18200,
+      18300,
+      5097000
     ]
   ],
   "indicators": {
-    "date": "2026-12-03",
-    "close": 18350,
+    "date": "2026-12-14",
+    "close": 18300,
     "sma50": null,
     "sma200": null,
-    "ema12": null,
+    "ema12": 18313.288954635107,
     "ema26": null,
     "ema50": null,
     "ema200": null,
@@ -2100,11 +2100,11 @@
     "bollingerUpper": null,
     "bollingerMiddle": null,
     "bollingerLower": null,
-    "atr14": null
+    "atr14": 360.7142857142857
   },
   "relativeStrength": {
-    "20": 0.001302,
-    "60": 0.005498
+    "20": -0.002362,
+    "60": 0.004217
   },
   "notes": [
     {
@@ -2112,17 +2112,17 @@
       "horizonSessions": 20,
       "direction": "sideways",
       "thesis": "Technical-only view for the next 20 sessions: sideways. On the daily chart the close of 19250 on 2026-11-06 sits below the 20-day mean of 19495, below SMA50 at 19764 and below SMA200 at 20443, and the EMA12 line is under the EMA26 line with a slightly negative MACD histogram, so the near-term trend still points lower. Wilder RSI14 reads 45.6, in the neutral zone, while the Cutler RSI14 of the conditions module reads 42.4. The market regime label is sideways with high volatility. The early-November decline to a low of 18550 came on volume 2.1x its 20-session average; since then price rose about 3.8% from that low and closed at range position 0.45 of the 20-session range and 0.26 of the 60-session range. The close is above the value-area low of 18852 and below the point of control at 20133 of the 100-bar volume profile, and the historical cells for those two levels point in opposite directions. Over 20 sessions the stock gained 1.0% while the broad index fell 0.6%, but over 60 sessions it lost 5.4%. Neither a rise of 5% (about 20210) nor a fall of 4% (about 18480) is favoured by these readings, so the base case is a range between roughly 18550 and 20100. For reference only: this kind of call has not beaten an always-sideways answer in blind tests.",
-      "status": "pending",
-      "pendingReason": "immature",
+      "status": "scored",
+      "pendingReason": null,
       "targetDate": "2026-12-04",
-      "returnPct": null,
-      "hit": null
+      "returnPct": -0.03896103896103896,
+      "hit": true
     }
   ],
   "score": {
-    "scored": 0,
-    "hits": 0,
-    "baselineHits": 0,
-    "sampleStatus": "no-data"
+    "scored": 1,
+    "hits": 1,
+    "baselineHits": 1,
+    "sampleStatus": "insufficient-sample"
   }
 }

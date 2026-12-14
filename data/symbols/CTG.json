@@ -4,62 +4,6 @@
   "isBank": true,
   "candles": [
     [
-      "2025-11-17",
-      33193.42,
-      33329.6,
-      32921.07,
-      33261.51,
-      5020089
-    ],
-    [
-      "2025-11-18",
-      33295.56,
-      33738.14,
-      33261.51,
-      33636,
-      5463519
-    ],
-    [
-      "2025-11-19",
-      33636,
-      33636,
-      33193.42,
-      33601.96,
-      5024717
-    ],
-    [
-      "2025-11-20",
-      33567.91,
-      33567.91,
-      33125.33,
-      33431.73,
-      4546048
-    ],
-    [
-      "2025-11-21",
-      33091.29,
-      33499.82,
-      32887.02,
-      33431.73,
-      6524536
-    ],
-    [
-      "2025-11-24",
-      33431.73,
-      33499.82,
-      33193.42,
-      33227.47,
-      3621219
-    ],
-    [
-      "2025-11-25",
-      33159.38,
-      33329.6,
-      32784.89,
-      32784.89,
-      5573679
-    ],
-    [
       "2025-11-26",
       32887.02,
       33295.56,
@@ -2082,14 +2026,70 @@
       29850,
       30050,
       3121000
+    ],
+    [
+      "2026-12-04",
+      30000,
+      30100,
+      29750,
+      30100,
+      2576000
+    ],
+    [
+      "2026-12-07",
+      30050,
+      30250,
+      29900,
+      30150,
+      4049400
+    ],
+    [
+      "2026-12-08",
+      30150,
+      30250,
+      29650,
+      29750,
+      4268600
+    ],
+    [
+      "2026-12-09",
+      29700,
+      30000,
+      29400,
+      29900,
+      5801600
+    ],
+    [
+      "2026-12-10",
+      29900,
+      29950,
+      29650,
+      29700,
+      1814400
+    ],
+    [
+      "2026-12-11",
+      29550,
+      29650,
+      29400,
+      29400,
+      5063400
+    ],
+    [
+      "2026-12-14",
+      29450,
+      29700,
+      29300,
+      29450,
+      4261400
     ]
   ],
   "indicators": {
-    "date": "2026-12-03",
-    "close": 30050,
+    "date": "2026-12-14",
+    "close": 29450,
     "sma50": null,
     "sma200": null,
-    "ema12": null,
+    "ema12": 29789.546351084813,
     "ema26": null,
     "ema50": null,
     "ema200": null,
@@ -2100,11 +2100,11 @@
     "bollingerUpper": null,
     "bollingerMiddle": null,
     "bollingerLower": null,
-    "atr14": null
+    "atr14": 489.2857142857143
   },
   "relativeStrength": {
-    "20": 0.015849,
-    "60": 0.075909
+    "20": -0.023055,
+    "60": 0.058173
   },
   "notes": [
     {
@@ -2112,17 +2112,17 @@
       "horizonSessions": 20,
       "direction": "sideways",
       "thesis": "Daily candles only, 20-session view: sideways, for reference only. The close of 31850 on 2026-11-06 is the highest close of the last 20 sessions after a rise of 6.0% over three sessions, with volume at 2.4x and then 1.5x its 20-session average on the last two bars. Wilder RSI14 is near 64.8, below the 70 line. MACD is above its signal line and the histogram is positive. The close is above SMA50 near 30467 and above the upper Bollinger band near 31693, but it is still below EMA200 near 32039 and below SMA200 near 33221, and the 60-session high of 32800 and the upper edge of the 100-bar value area near 33615 sit overhead. Over 60 sessions the stock is down 1.4%, so the longer trend is not yet confirmed as turned. A move of +5% from the close would need about 33440, which is above SMA200; a decline of 4% would mean about 30580, near the volume point of control of 30704. Momentum is strong for the short term, but the close stretched beyond the upper band and the long averages above it argue for a range between those two levels rather than a clean break in either direction. Relative strength over 20 sessions is positive against the index and the bank peers. No historical statistics or base rates exist for this symbol, and this kind of call has never been tested on it.",
-      "status": "pending",
-      "pendingReason": "immature",
+      "status": "scored",
+      "pendingReason": null,
       "targetDate": "2026-12-04",
-      "returnPct": null,
-      "hit": null
+      "returnPct": -0.05494505494505495,
+      "hit": false
     }
   ],
   "score": {
-    "scored": 0,
+    "scored": 1,
     "hits": 0,
     "baselineHits": 0,
-    "sampleStatus": "no-data"
+    "sampleStatus": "insufficient-sample"
   }
 }

@@ -4,62 +4,6 @@
   "isBank": false,
   "candles": [
     [
-      "2025-11-17",
-      45261,
-      46368.45,
-      45261,
-      45742.5,
-      4101027
-    ],
-    [
-      "2025-11-18",
-      46079.55,
-      46705.5,
-      45261,
-      46705.5,
-      3672930
-    ],
-    [
-      "2025-11-19",
-      46657.35,
-      46657.35,
-      45886.95,
-      46657.35,
-      3745970
-    ],
-    [
-      "2025-11-20",
-      46561.05,
-      47379.6,
-      46224,
-      47090.7,
-      3356672
-    ],
-    [
-      "2025-11-21",
-      46272.15,
-      47812.95,
-      46272.15,
-      47812.95,
-      3952869
-    ],
-    [
-      "2025-11-24",
-      47812.95,
-      50076,
-      47524.05,
-      49450.05,
-      6075447
-    ],
-    [
-      "2025-11-25",
-      49787.1,
-      50076,
-      48727.8,
-      49401.9,
-      4466143
-    ],
-    [
       "2025-11-26",
       49498.2,
       49546.35,
@@ -2082,14 +2026,70 @@
       54900,
       55000,
       19407000
+    ],
+    [
+      "2026-12-04",
+      56000,
+      57000,
+      55000,
+      55000,
+      5036200
+    ],
+    [
+      "2026-12-07",
+      54700,
+      54700,
+      52600,
+      52900,
+      12310500
+    ],
+    [
+      "2026-12-08",
+      52300,
+      53400,
+      50700,
+      52000,
+      13865200
+    ],
+    [
+      "2026-12-09",
+      51900,
+      55500,
+      51800,
+      55000,
+      11517700
+    ],
+    [
+      "2026-12-10",
+      54600,
+      55400,
+      53900,
+      55000,
+      6751500
+    ],
+    [
+      "2026-12-11",
+      54100,
+      55500,
+      54100,
+      54900,
+      5498500
+    ],
+    [
+      "2026-12-14",
+      55100,
+      58700,
+      55100,
+      57800,
+      13975800
     ]
   ],
   "indicators": {
-    "date": "2026-12-03",
-    "close": 55000,
+    "date": "2026-12-14",
+    "close": 57800,
     "sma50": null,
     "sma200": null,
-    "ema12": null,
+    "ema12": 56628.94477317554,
     "ema26": null,
     "ema50": null,
     "ema200": null,
@@ -2100,11 +2100,11 @@
     "bollingerUpper": null,
     "bollingerMiddle": null,
     "bollingerLower": null,
-    "atr14": null
+    "atr14": 2350
   },
   "relativeStrength": {
-    "20": -0.081692,
-    "60": -0.140089
+    "20": -0.028715,
+    "60": -0.101296
   },
   "notes": [
     {
@@ -2112,17 +2112,17 @@
       "horizonSessions": 20,
       "direction": "sideways",
       "thesis": "Technical-only view on daily candles, for reference only. The stock fell from a high of 79500 in early September to a low of 57600 on 2026-10-20, then rebounded and has moved in a band of roughly 60100 to 64900 for the last eleven sessions. The latest session (2026-11-06) closed at 62100, down 1.9%, forming a doji with a shooting-star shape on volume 0.64x its 20-session average. The close is below SMA50 67158 and below SMA200 64866, and EMA12 sits below EMA26, so the medium trend remains down. Momentum is mixed rather than weak: Wilder RSI14 is 43.4 while the Cutler RSI14 of the conditions module reads 55.7, and the MACD histogram is positive as the MACD line recovers toward its signal from below zero. The regime module labels the market sideways with low volatility. Over the last 20 and 60 sessions the stock trailed the VN-Index by 5.3 and 11.2 percentage points. The close sits at the lower edge of the 100-bar value area and well below its point of control near 69150, so overhead supply is visible. With the decline slowing, a compressed range and no confirmed reversal, the base case is a range-bound path over the next 20 sessions, inside the scoring band of +5% and -4% from the signal close. A daily close above 65300 would point to a test of the moving averages above; a daily close below 59600 would reopen the October low near 57600.",
-      "status": "pending",
-      "pendingReason": "immature",
+      "status": "scored",
+      "pendingReason": null,
       "targetDate": "2026-12-04",
-      "returnPct": null,
-      "hit": null
+      "returnPct": -0.11433172302737521,
+      "hit": false
     }
   ],
   "score": {
-    "scored": 0,
+    "scored": 1,
     "hits": 0,
     "baselineHits": 0,
-    "sampleStatus": "no-data"
+    "sampleStatus": "insufficient-sample"
   }
 }

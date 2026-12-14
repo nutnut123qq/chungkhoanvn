@@ -4,62 +4,6 @@
   "isBank": true,
   "candles": [
     [
-      "2025-11-17",
-      59502,
-      59898.68,
-      59402.83,
-      59700.34,
-      1590410
-    ],
-    [
-      "2025-11-18",
-      59898.68,
-      59898.68,
-      59303.66,
-      59402.83,
-      2164351
-    ],
-    [
-      "2025-11-19",
-      59402.83,
-      59601.17,
-      58807.81,
-      58906.98,
-      2901159
-    ],
-    [
-      "2025-11-20",
-      59105.32,
-      59204.49,
-      58708.64,
-      58906.98,
-      2262705
-    ],
-    [
-      "2025-11-21",
-      58609.47,
-      58708.64,
-      58212.79,
-      58510.3,
-      3457418
-    ],
-    [
-      "2025-11-24",
-      58510.3,
-      58807.81,
-      58212.79,
-      58311.96,
-      2030875
-    ],
-    [
-      "2025-11-25",
-      58411.13,
-      58510.3,
-      57716.94,
-      57716.94,
-      2762787
-    ],
-    [
       "2025-11-26",
       58014.45,
       58113.62,
@@ -2082,14 +2026,70 @@
       49200,
       49200,
       2189300
+    ],
+    [
+      "2026-12-04",
+      49500,
+      49800,
+      49100,
+      49800,
+      2473400
+    ],
+    [
+      "2026-12-07",
+      49900,
+      50600,
+      49550,
+      49650,
+      3345600
+    ],
+    [
+      "2026-12-08",
+      49600,
+      49750,
+      47700,
+      47700,
+      7765600
+    ],
+    [
+      "2026-12-09",
+      47700,
+      49350,
+      47000,
+      49350,
+      6759000
+    ],
+    [
+      "2026-12-10",
+      49250,
+      49250,
+      48500,
+      48650,
+      2308300
+    ],
+    [
+      "2026-12-11",
+      48100,
+      48550,
+      48000,
+      48000,
+      2751400
+    ],
+    [
+      "2026-12-14",
+      48200,
+      48500,
+      47800,
+      47800,
+      2576600
     ]
   ],
   "indicators": {
-    "date": "2026-12-03",
-    "close": 49200,
+    "date": "2026-12-14",
+    "close": 47800,
     "sma50": null,
     "sma200": null,
-    "ema12": null,
+    "ema12": 48923.86587771203,
     "ema26": null,
     "ema50": null,
     "ema200": null,
@@ -2100,11 +2100,11 @@
     "bollingerUpper": null,
     "bollingerMiddle": null,
     "bollingerLower": null,
-    "atr14": null
+    "atr14": 1078.5714285714287
   },
   "relativeStrength": {
-    "20": -0.054135,
-    "60": -0.064758
+    "20": -0.069499,
+    "60": -0.117384
   },
   "notes": [
     {
@@ -2112,17 +2112,17 @@
       "horizonSessions": 20,
       "direction": "sideways",
       "thesis": "VCB daily candles, technical-only view over 20 sessions, for reference only. The close of 2026-11-06 was 53600, below SMA50 57414 and SMA200 60161, with EMA12 under EMA26 and a negative MACD histogram. The trend label is bearish with normal volatility. The stock fell 5.5% over 20 sessions and 10.4% over 60 sessions, about 4.9 and 7.7 points weaker than the VN-Index. The close sits near the bottom of its ranges: range position 0.09 over 20 sessions and 0.06 over 60 sessions. On 2026-11-02 the price fell 4.8% on volume 3.2x its 20-session average, then the 2026-11-03 low of 53100 held for four sessions while closes moved between 53500 and 54800. Wilder RSI14 is 34.9, close to oversold but not in it, and the close is near the lower Bollinger band 53466. Downside momentum is clear, yet the stretch from the averages and the held low argue against an extended further decline of 4% or more within 20 sessions. The base case is a range between about 53100 and 56500. A daily close below 53100 would weaken this view toward down; a close back above SMA50 would point to recovery. Not yet confirmed either way.",
-      "status": "pending",
-      "pendingReason": "immature",
+      "status": "scored",
+      "pendingReason": null,
       "targetDate": "2026-12-04",
-      "returnPct": null,
-      "hit": null
+      "returnPct": -0.0708955223880597,
+      "hit": false
     }
   ],
   "score": {
-    "scored": 0,
+    "scored": 1,
     "hits": 0,
     "baselineHits": 0,
-    "sampleStatus": "no-data"
+    "sampleStatus": "insufficient-sample"
   }
 }

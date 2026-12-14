@@ -4,62 +4,6 @@
   "isBank": false,
   "candles": [
     [
-      "2025-11-17",
-      24148.51,
-      24416.34,
-      24148.51,
-      24371.7,
-      32185516
-    ],
-    [
-      "2025-11-18",
-      24327.06,
-      24639.52,
-      24237.79,
-      24550.25,
-      35057611
-    ],
-    [
-      "2025-11-19",
-      24550.25,
-      25309.07,
-      24505.61,
-      24639.52,
-      56361831
-    ],
-    [
-      "2025-11-20",
-      24728.79,
-      24818.07,
-      24237.79,
-      24327.06,
-      23088344
-    ],
-    [
-      "2025-11-21",
-      24237.79,
-      24505.61,
-      24014.6,
-      24460.97,
-      22631995
-    ],
-    [
-      "2025-11-24",
-      24460.97,
-      24594.88,
-      24193.15,
-      24193.15,
-      14731766
-    ],
-    [
-      "2025-11-25",
-      24237.79,
-      24416.34,
-      24014.6,
-      24014.6,
-      24370268
-    ],
-    [
       "2025-11-26",
       24059.24,
       24282.42,
@@ -2082,14 +2026,70 @@
       20000,
       20100,
       21814100
+    ],
+    [
+      "2026-12-04",
+      20100,
+      20250,
+      19800,
+      20000,
+      18000200
+    ],
+    [
+      "2026-12-07",
+      20000,
+      20150,
+      19900,
+      20100,
+      11587900
+    ],
+    [
+      "2026-12-08",
+      20000,
+      20150,
+      19700,
+      19700,
+      17198100
+    ],
+    [
+      "2026-12-09",
+      19700,
+      20000,
+      19350,
+      20000,
+      25370500
+    ],
+    [
+      "2026-12-10",
+      19950,
+      20250,
+      19800,
+      20200,
+      13361500
+    ],
+    [
+      "2026-12-11",
+      20000,
+      20150,
+      19800,
+      19800,
+      14032700
+    ],
+    [
+      "2026-12-14",
+      19950,
+      20100,
+      19800,
+      19800,
+      11124600
     ]
   ],
   "indicators": {
-    "date": "2026-12-03",
-    "close": 20100,
+    "date": "2026-12-14",
+    "close": 19800,
     "sma50": null,
     "sma200": null,
-    "ema12": null,
+    "ema12": 19946.178500986192,
     "ema26": null,
     "ema50": null,
     "ema200": null,
@@ -2100,11 +2100,11 @@
     "bollingerUpper": null,
     "bollingerMiddle": null,
     "bollingerLower": null,
-    "atr14": null
+    "atr14": 410.7142857142857
   },
   "relativeStrength": {
-    "20": -0.025678,
-    "60": 0.008646
+    "20": -0.017358,
+    "60": 0.003413
   },
   "notes": [
     {
@@ -2112,17 +2112,17 @@
       "horizonSessions": 20,
       "direction": "sideways",
       "thesis": "Technical-only view on daily candles, 20-session horizon: sideways. HPG closed 21200 on 2026-11-06 with a spinning top after easing from 21700 two sessions earlier. The close is above SMA50 21013 and EMA50 21118 but below EMA200 22297 and SMA200 22948, so the longer trend is still down while the medium trend has flattened. The market regime label is sideways with normal volatility. Wilder RSI14 is 52.6 and the simple-average RSI14 is 57.3, both in the neutral zone. MACD is above its signal line with a positive histogram of 0.14 ATR14. The close is inside the Bollinger band (20326 to 21624) at range position 0.62 of the 20-session range (20050 to 21900). The close is below the 100-bar volume point of control near 22048 and above the value-area low near 20481. Over 20 sessions the stock rose 5.5% while the VN-Index fell 0.6%; over 60 sessions it fell 3.9%, about 1.1 points worse than the index. The last five sessions averaged 1.5x the volume of the 20 sessions before them. Neither side shows a clear break: the +5% threshold lies above the point of control and close to the 60-session high 22400, while the -4% threshold lies near the lower Bollinger band and the value-area low. No historical condition statistics exist for this symbol and the method has never been tested on it, so this view is for reference only.",
-      "status": "pending",
-      "pendingReason": "immature",
+      "status": "scored",
+      "pendingReason": null,
       "targetDate": "2026-12-04",
-      "returnPct": null,
-      "hit": null
+      "returnPct": -0.05660377358490566,
+      "hit": false
     }
   ],
   "score": {
-    "scored": 0,
+    "scored": 1,
     "hits": 0,
     "baselineHits": 0,
-    "sampleStatus": "no-data"
+    "sampleStatus": "insufficient-sample"
   }
 }

@@ -4,62 +4,6 @@
   "isBank": false,
   "candles": [
     [
-      "2025-11-17",
-      28405.44,
-      28849.28,
-      28109.55,
-      28701.33,
-      4637848
-    ],
-    [
-      "2025-11-18",
-      28701.33,
-      28750.64,
-      27862.98,
-      27862.98,
-      4241456
-    ],
-    [
-      "2025-11-19",
-      27961.6,
-      28306.81,
-      27271.2,
-      27616.4,
-      2918112
-    ],
-    [
-      "2025-11-20",
-      27715.03,
-      28060.23,
-      27172.56,
-      27616.4,
-      1873357
-    ],
-    [
-      "2025-11-21",
-      27271.2,
-      27567.08,
-      27073.94,
-      27419.14,
-      1916549
-    ],
-    [
-      "2025-11-24",
-      27616.4,
-      27715.03,
-      27320.51,
-      27320.51,
-      885479
-    ],
-    [
-      "2025-11-25",
-      27221.88,
-      27715.03,
-      26630.1,
-      26728.73,
-      2659117
-    ],
-    [
       "2025-11-26",
       26778.04,
       27419.14,
@@ -2082,14 +2026,70 @@
       28000,
       28000,
       1005900
+    ],
+    [
+      "2026-12-04",
+      28200,
+      28450,
+      27350,
+      28350,
+      1186600
+    ],
+    [
+      "2026-12-07",
+      28350,
+      28850,
+      28350,
+      28800,
+      1173600
+    ],
+    [
+      "2026-12-08",
+      28850,
+      29700,
+      28800,
+      29200,
+      2202700
+    ],
+    [
+      "2026-12-09",
+      29200,
+      29500,
+      28500,
+      29300,
+      1468800
+    ],
+    [
+      "2026-12-10",
+      29300,
+      29700,
+      29000,
+      29350,
+      1080800
+    ],
+    [
+      "2026-12-11",
+      29200,
+      29550,
+      28900,
+      28900,
+      1215300
+    ],
+    [
+      "2026-12-14",
+      28900,
+      29450,
+      28650,
+      28700,
+      755100
     ]
   ],
   "indicators": {
-    "date": "2026-12-03",
-    "close": 28000,
+    "date": "2026-12-14",
+    "close": 28700,
     "sma50": null,
     "sma200": null,
-    "ema12": null,
+    "ema12": 28457.544378698225,
     "ema26": null,
     "ema50": null,
     "ema200": null,
@@ -2100,11 +2100,11 @@
     "bollingerUpper": null,
     "bollingerMiddle": null,
     "bollingerLower": null,
-    "atr14": null
+    "atr14": 882.1428571428571
   },
   "relativeStrength": {
-    "20": -0.011914,
-    "60": -0.011586
+    "20": 0.03168,
+    "60": -0.003197
   },
   "notes": [
     {
@@ -2112,17 +2112,17 @@
       "horizonSessions": 20,
       "direction": "sideways",
       "thesis": "Daily candles only. The close of 29300 on 2026-11-06 is 10.8% lower than 20 sessions earlier and 6.7% lower than 60 sessions earlier, and sits at range position 0.05 of the 20-session high-low range (low 29100, high 33100). Trend structure is bearish: the close is below SMA50 (31847) and SMA200 (33478), and the MACD histogram is negative with the fast EMA under the slow one. Against VNINDEX the stock lagged by 10.2 points over 20 sessions and by 4.0 points over 60 sessions. The decline is stretched rather than accelerating: Wilder RSI14 is at 35.4, not oversold, the close is near the lower Bollinger band at 29249, and the 29100 low of 2026-11-02 was followed by a two-session rebound to 30200 before the latest bar gave most of it back on volume 1.06x its 20-session average. The regime label is sideways with normal volatility. View over 20 sessions: sideways, meaning a close between -4% and +5% of 29300, with a bearish tilt. A daily close below 29100 would shift the picture toward a further decline; a recovery above the 20-session middle band near 31180 would weaken the bearish structure. This view is for reference only and this kind of call has never been tested on this stock.",
-      "status": "pending",
-      "pendingReason": "immature",
+      "status": "scored",
+      "pendingReason": null,
       "targetDate": "2026-12-04",
-      "returnPct": null,
-      "hit": null
+      "returnPct": -0.018983279115001805,
+      "hit": true
     }
   ],
   "score": {
-    "scored": 0,
-    "hits": 0,
+    "scored": 1,
+    "hits": 1,
     "baselineHits": 0,
-    "sampleStatus": "no-data"
+    "sampleStatus": "insufficient-sample"
   }
 }
